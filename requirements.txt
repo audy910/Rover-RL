@@ -1,0 +1,11 @@
+gymnasium>=1.0
+pybullet
+stable-baselines3>=2.3
+torch
+numpy
+matplotlib
+imageio
+pillow
+tensorboard
+onnx
+onnxruntime
