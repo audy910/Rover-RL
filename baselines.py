@@ -1,32 +1,13 @@
-"""
-baselines.py — hand-written driver for the sidewalk env (non-learned baseline)
-
-    python evaluate.py --model heuristic --mode pivot --level all
-
-Steers using two things only (no obstacle avoidance):
-    heading  - the direction to the current waypoint (GPS + IMU)
-    center   - where the sidewalk's center is in the camera row
-Each step it aims at a blend of the two:
-    waypoint roughly ahead (within ~34 deg) and sidewalk visible
-        -> aim halfway between the waypoint and the sidewalk center
-           (follows the path, smooths out GPS noise)
-    waypoint far off to the side (usually a corner) or sidewalk not visible
-        -> aim straight at the waypoint
-Then the aim angle becomes a command:
-    within ~14 deg -> forward; beyond ~52 deg -> sharp turn; otherwise gentle turn
-
-Works on the 55-value observation of rover_bullet_env.py.
-"""
 
 import numpy as np
 
-CAMERA_HFOV = np.radians(70.0)     # must match RoverBulletEnv.camera_hfov
-CENTER_WEIGHT = 0.5                # how much the sidewalk center counts vs. the waypoint
+CAMERA_HFOV = np.radians(70.0)     
+CENTER_WEIGHT = 0.5                
 
 
 def heuristic_policy(obs):
-    bearing = np.arctan2(obs[53], obs[54])     # angle to the waypoint (radians, + = left)
-    u, visible = obs[48], obs[51]              # sidewalk center in the image (+1 = left), visible flag
+    bearing = np.arctan2(obs[53], obs[54])     
+    u, visible = obs[48], obs[51]              
 
     target = bearing
     if visible and abs(bearing) < 0.6:

@@ -40,7 +40,7 @@ the far-apart axles beats the turning force across the narrow track.)
 
 Observation per frame (55 values, all in [-1, 1]):
     [0:24]   object lidar, 24 bins (15 deg each), bin 0 = straight ahead,
-             counter-clockwise; nearest object in the bin / max_range
+             counter-clockwise; neares t object in the bin / max_range
     [24:48]  change in each object-lidar bin since the previous step
              (shows whether something is approaching)
     [48]     sidewalk center in the camera image: horizontal position of the
@@ -79,8 +79,6 @@ Reward (per 0.2 s step):
 Actions (Discrete(9)):
     0 forward, 1 forward-left, 2 forward-right, 3 left, 4 right,
     5 back-left, 6 back-right, 7 back, 8 stop
-
-Uses plain `pybullet` only (NOT pybullet_envs, which pulls in the old `gym`).
 """
 
 import bisect
@@ -104,8 +102,7 @@ ARC_TABLE = [
     (0.30, -1 / 0.8),     # right
     (-0.25, 1 / 0.8),     # back-left
     (-0.25, -1 / 0.8),    # back-right
-    (-0.50, 0.0),         # back
-    (0.0, 0.0),           # stop
+    (-0.50, 0.0)         # back
 ]
 PIVOT_TURN_RATE = 1.2     # rad/s commanded for left/right in pivot mode
 
@@ -357,7 +354,7 @@ class RoverBulletEnv(gym.Env):
         self.traffic_scale = -0.1          # per step at time-to-contact 0
 
         self.frame_dim = 2 * n_bins + 4 + 3   # lidar, lidar change, sidewalk (center, left, right, visible), waypoint
-        self.action_space = spaces.Discrete(8)
+        self.action_space = spaces.Discrete(len(ARC_TABLE))
         self.observation_space = spaces.Box(-1.0, 1.0, shape=(self.frame_dim * self.history,),
                                             dtype=np.float32)
 

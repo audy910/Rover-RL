@@ -1,3 +1,4 @@
+import fractions
 import os
 os.environ["KMP_DUPLICATE_LIB_OK"] = "TRUE"
 import argparse
@@ -13,7 +14,6 @@ def get_env(sim):
 
 
 def load_model(path):
-    """Load a PPO or DQN / Double DQN model (whichever algorithm saved the file)."""
     import zipfile, json
     from stable_baselines3 import PPO, DQN
     with zipfile.ZipFile(path) as z:
@@ -25,6 +25,7 @@ def load_model(path):
 
 def run_level(env, model, level, args, frames):
     results = []
+    all_actions = []
     for i in range(args.episodes):
         obs, _ = env.reset(seed=args.seed_start + i, options={"level": level})
         record = args.gif and i < args.gif_episodes
@@ -36,6 +37,7 @@ def run_level(env, model, level, args, frames):
                 action = model(obs)
             else:
                 action, _ = model.predict(obs, deterministic=True)
+            all_actions.append(action)
             obs, _, term, trunc, info = env.step(action)
             done = term or trunc
             if record:
@@ -59,6 +61,9 @@ def run_level(env, model, level, args, frames):
     print(f"  timeout rate      {mean('timeout'):.3f}")
     print(f"  path efficiency   {np.mean(effs) if effs else 0.0:.3f}  (successful episodes)")
     print(f"  mean steps        {mean('episode_steps'):.1f}")
+    counts = np.bincount(all_actions,minlength=env.action_space.n)
+    fractions = counts /counts.sum() if counts.sum() > 0 else np.zeros_like(counts)
+    print(f"  actions taken    "+ ", ".join(f"{a}:{f:.3f}" for a, f in enumerate(fractions)) )
 
 
 def main():

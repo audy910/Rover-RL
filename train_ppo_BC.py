@@ -9,15 +9,15 @@ from stable_baselines3.common.callbacks import BaseCallback, CheckpointCallback,
 from rover_bullet_env import RoverBulletEnv
 
 MODE = "pivot"          # "pivot" or "arc"
-SEED = 2
+SEED = 1
 STEPS = 1000000
 USE_BC = False          # start from the heuristic (behavior cloning), then PPO fine-tunes
 HISTORY = 4             # stack the last 4 observations so the model can see how things move
-RUN = f"{MODE}_seed{SEED}_PPO" + ("_bc" if USE_BC else "") + f"_h{HISTORY}" + ("_adjustedRewardsSpeed")
+RUN = f"{MODE}_seed{SEED}_PPO" + ("_bc" if USE_BC else "") + f"_h{HISTORY}" + ("_adjustedRewards_just3")
 
 
 class Curriculum(BaseCallback):
-    def __init__(self, max_level=3, window=200, threshold=0.95, max_steps_per_level=500_000):
+    def __init__(self, max_level=3, window=200, threshold=0.95, max_steps_per_level=700_000):
         super().__init__()
         self.max_level = max_level
         self.window = window                  # judge the level on this many recent episodes
@@ -58,7 +58,7 @@ if __name__ == "__main__":
     env = make_vec_env(RoverBulletEnv, n_envs=8,
                        seed=SEED * 100,          
                        vec_env_cls=SubprocVecEnv,
-                       env_kwargs=dict(mode=MODE, level=0, history=HISTORY))
+                       env_kwargs=dict(mode=MODE, level=3, history=HISTORY))
     env = VecNormalize(env, norm_obs=False, norm_reward=True, gamma=0.99)
 
     model = PPO("MlpPolicy", env,
@@ -81,11 +81,12 @@ if __name__ == "__main__":
         print("collecting heuristic demonstrations...")
         demos = collect_demos(MODE, episodes_per_level=150, history=HISTORY)
         pretrain(model, demos, epochs=10, normalized_rewards=True)
-
+    curriculum = Curriculum() 
+    curriculum.level = 3
     checkpoint = CheckpointCallback(save_freq=250_000 // 8,      # ~every 250k total steps
                                     save_path=f"runs/{RUN}_ckpt", name_prefix="ckpt")
     try:
-        model.learn(total_timesteps=STEPS, callback=CallbackList([Curriculum(), checkpoint]),
+        model.learn(total_timesteps=STEPS, callback=CallbackList([curriculum, checkpoint]),
                     tb_log_name=RUN)
     finally:
         model.save(f"runs/{RUN}")      

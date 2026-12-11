@@ -1,6 +1,4 @@
-"""Plot training curves from a TensorBoard log folder.
-usage: python plot_training.py <folder with tfevents file> <output.png> "<title>"
-"""
+
 import sys, numpy as np, matplotlib
 matplotlib.use("Agg"); import matplotlib.pyplot as plt
 from tensorboard.backend.event_processing.event_accumulator import EventAccumulator as E

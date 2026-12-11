@@ -1,0 +1,113 @@
+group,mode,trained_env,eval_env,file,level,episodes,success,collision,hit_static,hit_moving,off_path,tipped,timeout,path_efficiency,mean_steps
+PPO V1,arc,V1,V2,runs/arc_seed1_PPO_h4.zip,0,100,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9628000881476733,67.84
+PPO V1,arc,V1,V2,runs/arc_seed0_PPO_h4.zip,0,100,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9467908902104493,79.83
+PPO V1,arc,V1,V2,runs/arc_seed0_PPO_h4.zip,3,100,0.36,0.63,0.0,0.63,0.01,0.0,0.0,0.944703570649361,55.82
+PPO V1,arc,V1,V2,runs/arc_seed1_PPO_h4.zip,1,100,0.93,0.07,0.02,0.05,0.0,0.0,0.0,0.9683951795880683,85.18
+PPO V1,arc,V1,V2,runs/arc_seed0_PPO_h4.zip,1,100,0.91,0.07,0.0,0.07,0.02,0.0,0.0,0.9485362462638789,90.31
+PPO V1,arc,V1,V2,runs/arc_seed0_PPO_h4.zip,2,100,0.62,0.35,0.0,0.35,0.02,0.0,0.01,0.9645372041447813,76.41
+PPO V1,arc,V1,V2,runs/arc_seed2_PPO_h4.zip,0,100,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9858277586378713,66.2
+PPO V1,arc,V1,V2,runs/arc_seed1_PPO_h4.zip,2,100,0.68,0.32,0.0,0.32,0.0,0.0,0.0,0.9784617214488401,72.83
+PPO V1,arc,V1,V2,runs/arc_seed1_PPO_h4.zip,3,100,0.34,0.65,0.0,0.65,0.01,0.0,0.0,0.9800387930552946,55.6
+PPO V1,arc,V1,V2,runs/arc_seed2_PPO_h4.zip,1,100,0.93,0.07,0.01,0.06,0.0,0.0,0.0,0.982148995842558,76.52
+PPO V1,arc,V1,V2,runs/arc_seed2_PPO_h4.zip,2,100,0.67,0.32,0.0,0.32,0.01,0.0,0.0,0.9810093855138629,68.58
+PPO V1,arc,V1,V2,runs/arc_seed2_PPO_h4.zip,3,100,0.47,0.53,0.0,0.53,0.0,0.0,0.0,0.9858411924605192,55.5
+PPO V1,pivot,V1,V2,runs/pivot_seed0_PPO_h4.zip,0,100,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9807172976480646,62.53
+PPO V1,pivot,V1,V2,runs/pivot_seed0_PPO_h4.zip,1,100,0.94,0.04,0.0,0.04,0.02,0.0,0.0,0.9847385504984586,75.47
+PPO V1,pivot,V1,V2,runs/pivot_seed1_PPO_h4.zip,0,100,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9807620904666667,61.3
+PPO V1,pivot,V1,V2,runs/pivot_seed0_PPO_h4.zip,2,100,0.66,0.31,0.01,0.3,0.03,0.0,0.0,0.983725908261476,65.6
+PPO V1,pivot,V1,V2,runs/pivot_seed0_PPO_h4.zip,3,100,0.4,0.57,0.0,0.57,0.03,0.0,0.0,0.9677940736408814,53.1
+PPO V1,pivot,V1,V2,runs/pivot_seed1_PPO_h4.zip,1,100,0.93,0.06,0.0,0.05,0.01,0.01,0.0,0.9845082163590573,75.44
+PPO V1,pivot,V1,V2,runs/pivot_seed1_PPO_h4.zip,2,100,0.72,0.28,0.0,0.28,0.0,0.0,0.0,0.9905090021683635,69.36
+PPO V1,pivot,V1,V2,runs/pivot_seed2_PPO_h4.zip,0,100,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9781298738403885,57.6
+PPO V1,pivot,V1,V2,runs/pivot_seed1_PPO_h4.zip,3,100,0.4,0.58,0.0,0.58,0.02,0.0,0.0,0.9832580974823187,51.62
+PPO V1,pivot,V1,V2,runs/pivot_seed2_PPO_h4.zip,1,100,0.93,0.04,0.0,0.04,0.03,0.0,0.0,0.9823769787225258,66.95
+PPO V1,pivot,V1,V2,runs/pivot_seed2_PPO_h4.zip,2,100,0.71,0.26,0.0,0.26,0.03,0.0,0.0,0.9865639868910705,63.4
+PPO V1,pivot,V1,V2,runs/pivot_seed2_PPO_h4.zip,3,100,0.44,0.56,0.0,0.56,0.0,0.0,0.0,0.9767190820800361,48.25
+DDQN,arc,V1,V2,runs/ddqn_arc_seed0_h4.zip,0,100,0.7,0.0,0.0,0.0,0.19,0.0,0.11,0.8414843372665998,103.05
+DDQN,arc,V1,V2,runs/ddqn_arc_seed0_h4.zip,1,100,0.51,0.12,0.01,0.11,0.31,0.0,0.06,0.7788924941229683,109.71
+DDQN,arc,V1,V2,runs/ddqn_arc_seed1_h4.zip,0,100,0.9,0.0,0.0,0.0,0.06,0.0,0.04,0.8937458803161655,79.49
+DDQN,arc,V1,V2,runs/ddqn_arc_seed0_h4.zip,3,100,0.25,0.61,0.0,0.61,0.13,0.0,0.01,0.7901552698983089,60.97
+DDQN,arc,V1,V2,runs/ddqn_arc_seed0_h4.zip,2,100,0.35,0.32,0.0,0.32,0.26,0.0,0.07,0.7841844604805494,99.59
+DDQN,arc,V1,V2,runs/ddqn_arc_seed1_h4.zip,1,100,0.52,0.15,0.01,0.14,0.27,0.0,0.06,0.8122743057897222,95.81
+DDQN,arc,V1,V2,runs/ddqn_arc_seed1_h4.zip,2,100,0.4,0.35,0.0,0.35,0.24,0.0,0.01,0.8316788871238792,81.36
+DDQN,arc,V1,V2,runs/ddqn_arc_seed2_h4.zip,0,100,0.81,0.0,0.0,0.0,0.11,0.0,0.08,0.8887675500664762,99.69
+DDQN,arc,V1,V2,runs/ddqn_arc_seed1_h4.zip,3,100,0.24,0.64,0.0,0.64,0.1,0.0,0.02,0.790331757560384,60.95
+DDQN,arc,V1,V2,runs/ddqn_arc_seed2_h4.zip,1,100,0.46,0.14,0.02,0.12,0.27,0.0,0.13,0.8117850709812203,118.9
+DDQN,arc,V1,V2,runs/ddqn_arc_seed2_h4.zip,3,100,0.2,0.67,0.01,0.66,0.12,0.0,0.01,0.8398649286155587,62.02
+DDQN,pivot,V1,V2,runs/ddqn_pivot_seed0_h4.zip,0,100,0.86,0.0,0.0,0.0,0.12,0.0,0.02,0.8353235424789656,90.29
+DDQN,arc,V1,V2,runs/ddqn_arc_seed2_h4.zip,2,100,0.32,0.32,0.0,0.32,0.26,0.0,0.1,0.8614815757033276,106.06
+DDQN,pivot,V1,V2,runs/ddqn_pivot_seed0_h4.zip,1,100,0.54,0.07,0.01,0.06,0.3,0.0,0.09,0.805114905199545,118.39
+DDQN,pivot,V1,V2,runs/ddqn_pivot_seed0_h4.zip,2,100,0.37,0.34,0.0,0.34,0.25,0.0,0.04,0.8278869401232399,85.36
+DDQN,pivot,V1,V2,runs/ddqn_pivot_seed1_h4.zip,0,100,0.94,0.0,0.0,0.0,0.02,0.0,0.04,0.875192930623638,81.07
+DDQN,pivot,V1,V2,runs/ddqn_pivot_seed0_h4.zip,3,100,0.24,0.61,0.0,0.61,0.15,0.0,0.0,0.7954476572963127,62.18
+DDQN,pivot,V1,V2,runs/ddqn_pivot_seed2_h4.zip,0,100,0.96,0.0,0.0,0.0,0.02,0.0,0.02,0.9558195943186348,64.93
+DDQN,pivot,V1,V2,runs/ddqn_pivot_seed1_h4.zip,1,100,0.62,0.11,0.0,0.11,0.19,0.0,0.08,0.8497292128273104,109.35
+DDQN,pivot,V1,V2,runs/ddqn_pivot_seed1_h4.zip,2,100,0.5,0.3,0.0,0.3,0.17,0.0,0.03,0.8750663875355571,90.82
+DDQN,pivot,V1,V2,runs/ddqn_pivot_seed1_h4.zip,3,100,0.27,0.66,0.0,0.66,0.07,0.0,0.0,0.8497439391357533,58.62
+DDQN,pivot,V1,V2,runs/ddqn_pivot_seed2_h4.zip,1,100,0.69,0.11,0.0,0.11,0.17,0.0,0.03,0.881018561949643,94.86
+DDQN,pivot,V1,V2,runs/ddqn_pivot_seed2_h4.zip,2,100,0.56,0.32,0.0,0.32,0.09,0.0,0.03,0.9145981731075381,81.04
+DDQN,pivot,V1,V2,runs/ddqn_pivot_seed2_h4.zip,3,100,0.36,0.61,0.01,0.6,0.03,0.0,0.0,0.904196037178636,49.95
+PPO V2,arc,V2,V1,runs/arc_seed0_PPO_h4_adjustedRewardsSpeed.zip,0,100,0.97,0.0,0.0,0.0,0.03,0.0,0.0,0.9704334030992697,76.33
+PPO V2,arc,V2,V1,runs/arc_seed0_PPO_h4_adjustedRewardsSpeed.zip,1,100,0.93,0.04,0.04,0.0,0.03,0.0,0.0,0.9733756860232875,85.5
+PPO V2,arc,V2,V1,runs/arc_seed0_PPO_h4_adjustedRewardsSpeed.zip,3,100,0.26,0.72,0.0,0.72,0.02,0.0,0.0,0.9768109841563659,41.5
+PPO V2,arc,V2,V2,runs/arc_seed0_PPO_h4_adjustedRewardsSpeed.zip,0,100,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9536812322414963,56.75
+PPO V2,arc,V2,V1,runs/arc_seed0_PPO_h4_adjustedRewardsSpeed.zip,2,100,0.52,0.41,0.01,0.4,0.07,0.0,0.0,0.9754972636462311,63.39
+PPO V2,arc,V2,V2,runs/arc_seed0_PPO_h4_adjustedRewardsSpeed.zip,1,100,0.92,0.06,0.02,0.04,0.02,0.0,0.0,0.9590713792757277,68.28
+PPO V2,arc,V2,V2,runs/arc_seed0_PPO_h4_adjustedRewardsSpeed.zip,2,100,0.72,0.26,0.01,0.25,0.02,0.0,0.0,0.9664120327482194,64.37
+PPO V2,arc,V2,V1,runs/arc_seed1_PPO_h4_adjustedRewardsSpeed.zip,0,100,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9874449629949286,77.05
+PPO V2,arc,V2,V2,runs/arc_seed0_PPO_h4_adjustedRewardsSpeed.zip,3,100,0.43,0.56,0.0,0.56,0.01,0.0,0.0,0.9610698928779341,49.1
+PPO V2,arc,V2,V2,runs/arc_seed1_PPO_h4_adjustedRewardsSpeed.zip,0,100,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9738032462105457,55.69
+PPO V2,arc,V2,V1,runs/arc_seed1_PPO_h4_adjustedRewardsSpeed.zip,3,100,0.24,0.76,0.0,0.76,0.0,0.0,0.0,0.9595517854968824,39.33
+PPO V2,arc,V2,V1,runs/arc_seed1_PPO_h4_adjustedRewardsSpeed.zip,2,100,0.54,0.42,0.01,0.41,0.04,0.0,0.0,0.9742601029260078,65.95
+PPO V2,arc,V2,V1,runs/arc_seed1_PPO_h4_adjustedRewardsSpeed.zip,1,100,0.99,0.01,0.01,0.0,0.0,0.0,0.0,0.9567678166735073,91.8
+PPO V2,arc,V2,V2,runs/arc_seed1_PPO_h4_adjustedRewardsSpeed.zip,1,100,0.95,0.05,0.0,0.05,0.0,0.0,0.0,0.9621656866001838,71.58
+PPO V2,arc,V2,V1,runs/arc_seed2_PPO_h4_adjustedRewardsSpeed.zip,0,100,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9805277007369044,77.86
+PPO V2,arc,V2,V2,runs/arc_seed1_PPO_h4_adjustedRewardsSpeed.zip,2,100,0.74,0.26,0.0,0.26,0.0,0.0,0.0,0.966873039234664,65.14
+PPO V2,arc,V2,V2,runs/arc_seed1_PPO_h4_adjustedRewardsSpeed.zip,3,100,0.47,0.53,0.0,0.53,0.0,0.0,0.0,0.9648211774200207,50.45
+PPO V2,arc,V2,V1,runs/arc_seed2_PPO_h4_adjustedRewardsSpeed.zip,2,100,0.56,0.43,0.01,0.42,0.01,0.0,0.0,0.9643721257696782,67.43
+PPO V2,arc,V2,V1,runs/arc_seed2_PPO_h4_adjustedRewardsSpeed.zip,1,100,0.99,0.0,0.0,0.0,0.0,0.0,0.01,0.9505568242180967,95.53
+PPO V2,arc,V2,V2,runs/arc_seed2_PPO_h4_adjustedRewardsSpeed.zip,0,100,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.969126411884189,55.95
+PPO V2,arc,V2,V1,runs/arc_seed2_PPO_h4_adjustedRewardsSpeed.zip,3,100,0.21,0.76,0.0,0.76,0.03,0.0,0.0,0.9730723405483462,40.26
+PPO V2,arc,V2,V2,runs/arc_seed2_PPO_h4_adjustedRewardsSpeed.zip,1,100,0.97,0.02,0.0,0.02,0.01,0.0,0.0,0.9599616109401455,71.02
+PPO V2,pivot,V2,V1,runs/pivot_seed0_PPO_h4_adjustedRewardsSpeed.zip,0,100,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9893015884529336,77.9
+PPO V2,arc,V2,V2,runs/arc_seed2_PPO_h4_adjustedRewardsSpeed.zip,2,100,0.69,0.3,0.0,0.3,0.01,0.0,0.0,0.9662881966641781,60.1
+PPO V2,arc,V2,V2,runs/arc_seed2_PPO_h4_adjustedRewardsSpeed.zip,3,100,0.4,0.6,0.0,0.6,0.0,0.0,0.0,0.9600616428767147,46.74
+PPO V2,pivot,V2,V1,runs/pivot_seed0_PPO_h4_adjustedRewardsSpeed.zip,1,100,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9890004940544732,87.18
+PPO V2,pivot,V2,V2,runs/pivot_seed0_PPO_h4_adjustedRewardsSpeed.zip,0,100,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9830115502285096,56.45
+PPO V2,pivot,V2,V1,runs/pivot_seed0_PPO_h4_adjustedRewardsSpeed.zip,2,100,0.58,0.42,0.0,0.42,0.0,0.0,0.0,0.9871388551206033,67.58
+PPO V2,pivot,V2,V1,runs/pivot_seed0_PPO_h4_adjustedRewardsSpeed.zip,3,100,0.24,0.72,0.0,0.72,0.04,0.0,0.0,0.9701436116469235,43.77
+PPO V2,pivot,V2,V2,runs/pivot_seed0_PPO_h4_adjustedRewardsSpeed.zip,1,100,0.95,0.05,0.0,0.05,0.0,0.0,0.0,0.9845173695437077,69.1
+PPO V2,pivot,V2,V1,runs/pivot_seed1_PPO_h4_adjustedRewardsSpeedFull.zip,0,100,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9877860979658665,77.28
+PPO V2,pivot,V2,V2,runs/pivot_seed0_PPO_h4_adjustedRewardsSpeed.zip,2,100,0.76,0.22,0.0,0.22,0.02,0.0,0.0,0.9823292109164107,65.57
+PPO V2,pivot,V2,V2,runs/pivot_seed0_PPO_h4_adjustedRewardsSpeed.zip,3,100,0.43,0.57,0.0,0.57,0.0,0.0,0.0,0.9713435107993509,49.72
+PPO V2,pivot,V2,V1,runs/pivot_seed1_PPO_h4_adjustedRewardsSpeedFull.zip,1,100,0.99,0.0,0.0,0.0,0.01,0.0,0.0,0.9934632306081098,82.84
+PPO V2,pivot,V2,V2,runs/pivot_seed1_PPO_h4_adjustedRewardsSpeedFull.zip,0,100,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9847838236190718,55.0
+PPO V2,pivot,V2,V1,runs/pivot_seed1_PPO_h4_adjustedRewardsSpeedFull.zip,3,100,0.27,0.73,0.0,0.73,0.0,0.0,0.0,0.98206795988476,41.09
+PPO V2,pivot,V2,V1,runs/pivot_seed1_PPO_h4_adjustedRewardsSpeedFull.zip,2,100,0.56,0.42,0.01,0.41,0.02,0.0,0.0,0.9916400359785141,62.44
+PPO V2,pivot,V2,V2,runs/pivot_seed1_PPO_h4_adjustedRewardsSpeedFull.zip,1,100,0.95,0.05,0.01,0.04,0.0,0.0,0.0,0.9883747295757126,65.42
+PPO V2,pivot,V2,V2,runs/pivot_seed1_PPO_h4_adjustedRewardsSpeedFull.zip,2,100,0.75,0.25,0.0,0.25,0.0,0.0,0.0,0.9904338242320547,61.27
+PPO V2,pivot,V2,V1,runs/pivot_seed2_PPO_h4_adjustedRewardsSpeed.zip,0,100,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9875909280691534,76.96
+PPO V2,pivot,V2,V2,runs/pivot_seed1_PPO_h4_adjustedRewardsSpeedFull.zip,3,100,0.44,0.56,0.0,0.56,0.0,0.0,0.0,0.989138688401178,47.88
+PPO V2,pivot,V2,V1,runs/pivot_seed2_PPO_h4_adjustedRewardsSpeed.zip,1,100,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9930295355304019,83.59
+PPO V2,pivot,V2,V1,runs/pivot_seed2_PPO_h4_adjustedRewardsSpeed.zip,2,100,0.58,0.4,0.0,0.4,0.02,0.0,0.0,0.9904432019348571,64.74
+PPO V2,pivot,V2,V1,runs/pivot_seed2_PPO_h4_adjustedRewardsSpeed.zip,3,100,0.27,0.71,0.0,0.71,0.02,0.0,0.0,0.9808302335089837,41.53
+PPO V2,pivot,V2,V2,runs/pivot_seed2_PPO_h4_adjustedRewardsSpeed.zip,0,100,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9864045473758485,54.57
+PPO V2,pivot,V2,V2,runs/pivot_seed2_PPO_h4_adjustedRewardsSpeed.zip,1,100,0.94,0.05,0.01,0.04,0.01,0.0,0.0,0.9856439257783052,65.51
+PPO V2,pivot,V2,V2,runs/pivot_seed2_PPO_h4_adjustedRewardsSpeed.zip,2,100,0.73,0.25,0.0,0.25,0.02,0.0,0.0,0.9920631013123086,59.68
+Heuristic,arc,-,V1,heuristic,0,100,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9867263970112141,77.53
+PPO V2,pivot,V2,V2,runs/pivot_seed2_PPO_h4_adjustedRewardsSpeed.zip,3,100,0.44,0.55,0.0,0.55,0.01,0.0,0.0,0.9882203022880084,48.67
+Heuristic,arc,-,V1,heuristic,2,100,0.45,0.54,0.04,0.5,0.01,0.0,0.0,0.9845392378547114,57.15
+Heuristic,arc,-,V1,heuristic,1,100,0.9,0.06,0.06,0.0,0.04,0.0,0.0,0.9894644480095154,80.66
+Heuristic,arc,-,V2,heuristic,0,100,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9817473782296868,55.94
+Heuristic,arc,-,V1,heuristic,3,100,0.22,0.78,0.05,0.73,0.0,0.0,0.0,0.9905111857499136,35.67
+Heuristic,pivot,-,V1,heuristic,0,100,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9850842212529001,78.92
+Heuristic,arc,-,V2,heuristic,1,100,0.81,0.18,0.09,0.09,0.01,0.0,0.0,0.9807588540319256,63.77
+Heuristic,arc,-,V2,heuristic,2,100,0.66,0.32,0.01,0.31,0.02,0.0,0.0,0.9877402718965627,57.02
+Heuristic,pivot,-,V1,heuristic,1,100,0.95,0.05,0.05,0.0,0.0,0.0,0.0,0.9931250674516032,82.87
+Heuristic,arc,-,V2,heuristic,3,100,0.32,0.67,0.01,0.66,0.01,0.0,0.0,0.9868926214726177,42.91
+Heuristic,pivot,-,V2,heuristic,0,100,1.0,0.0,0.0,0.0,0.0,0.0,0.0,0.9759671940778861,59.55
+Heuristic,pivot,-,V1,heuristic,2,100,0.45,0.54,0.05,0.49,0.01,0.0,0.0,0.9924973543449344,58.72
+Heuristic,pivot,-,V1,heuristic,3,100,0.23,0.77,0.06,0.71,0.0,0.0,0.0,0.9890649363380415,38.85
+Heuristic,pivot,-,V2,heuristic,1,100,0.85,0.15,0.04,0.11,0.0,0.0,0.0,0.9840215643687877,66.31
+Heuristic,pivot,-,V2,heuristic,2,100,0.63,0.36,0.0,0.36,0.01,0.0,0.0,0.9849888124802415,57.42
+Heuristic,pivot,-,V2,heuristic,3,100,0.31,0.68,0.01,0.67,0.01,0.0,0.0,0.9826985779404555,43.91

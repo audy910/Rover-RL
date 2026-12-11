@@ -1,20 +1,3 @@
-"""
-bc_pretrain.py — start PPO from the hand-written heuristic (behavior cloning)
-
-    from bc_pretrain import collect_demos, pretrain
-    demos = collect_demos(MODE, episodes_per_level=150, history=HISTORY)
-    pretrain(model, demos)          # then model.learn(...) as usual
-
-1. collect_demos: run the heuristic (baselines.py) on random maps at every level
-   and record (observation, action, discounted return) for every step.
-2. pretrain: train the PPO network on those demos before RL starts:
-     - policy: cross-entropy, so it picks the heuristic's action
-     - value:  regress to the returns the heuristic got, so PPO's first
-               advantage estimates aren't garbage (otherwise early PPO updates
-               tend to wreck the cloned policy)
-Then PPO fine-tunes from there and can learn things the heuristic can't
-(like dodging people), using the lidar the heuristic ignores.
-"""
 
 import numpy as np
 import torch
